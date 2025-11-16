@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11201.2 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIAdminRh", "APIAdminRh\APIAdminRh.csproj", "{C09ECD78-BD4A-4384-8E59-0263134859EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C09ECD78-BD4A-4384-8E59-0263134859EB}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{C09ECD78-BD4A-4384-8E59-0263134859EB}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{C09ECD78-BD4A-4384-8E59-0263134859EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C09ECD78-BD4A-4384-8E59-0263134859EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF06CCB1-94BA-4EC2-A311-CC5B6D91BF93}
+	EndGlobalSection
+EndGlobal
